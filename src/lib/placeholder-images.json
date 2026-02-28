@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-food",
+      "description": "Delicious gourmet burger with fresh ingredients",
+      "imageUrl": "https://images.unsplash.com/photo-1610440042657-612c34d95e9f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxnb3VybWV0JTIwYnVyZ2VyfGVufDB8fHx8MTc3MjI0ODMyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gourmet burger"
+    },
+    {
+      "id": "pizza-margherita",
+      "description": "Classic Pizza Margherita with fresh basil",
+      "imageUrl": "https://images.unsplash.com/photo-1564936281291-294551497d81?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYXJnaGVyaXRhJTIwcGl6emF8ZW58MHx8fHwxNzcyMjQ0MDgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "margherita pizza"
+    },
+    {
+      "id": "sushi-platter",
+      "description": "Fresh assorted sushi and sashimi platter",
+      "imageUrl": "https://images.unsplash.com/photo-1736885978380-8d7d9f7d7880?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdXNoaSUyMHBsYXR0ZXJ8ZW58MHx8fHwxNzcyMjYxMDgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sushi platter"
+    },
+    {
+      "id": "garden-salad",
+      "description": "Fresh garden salad with balsamic dressing",
+      "imageUrl": "https://images.unsplash.com/photo-1651352651327-adc2c800bc60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxnYXJkZW4lMjBzYWxhZHxlbnwwfHx8fDE3NzIyMTkzNDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "garden salad"
+    },
+    {
+      "id": "chocolate-lava-cake",
+      "description": "Warm chocolate lava cake with vanilla ice cream",
+      "imageUrl": "https://images.unsplash.com/photo-1576618148423-df549bcb6972?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaG9jb2xhdGUlMjBjYWtlfGVufDB8fHx8MTc3MjIxODc1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chocolate cake"
+    },
+    {
+      "id": "iced-latte",
+      "description": "Refreshing iced latte with caramel swirl",
+      "imageUrl": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxpY2VkJTIwbGF0dGV8ZW58MHx8fHwxNzcyMjYxMDgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "iced latte"
+    },
+    {
+      "id": "tacos-al-pastor",
+      "description": "Authentic Mexican tacos with pineapple",
+      "imageUrl": "https://images.unsplash.com/photo-1619301920463-a37f1764eb83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWV4aWNhbiUyMHRhY29zfGVufDB8fHx8MTc3MjE3OTk2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mexican tacos"
+    }
+  ]
 }
